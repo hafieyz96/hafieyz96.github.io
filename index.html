@@ -8,20 +8,33 @@
 <meta name="description" content="Muhammad Hafiz is a technical lead and senior PHP developer in Shah Alam, Malaysia. He builds yCloudx, a maintenance and building management platform.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
 <style>
-:root{color-scheme:light;--bg:#f5f5f3;--pan:#fff;--up:#ececea;--line:#dededa;--ink:#141416;--soft:#5a5a63;--acc:#2743d6}
+:root{color-scheme:dark;--bg:#0b0b10;--pan:#15151ce0;--up:#24242f;--line:#2e2e3b;--ink:#f1f1f6;--soft:#a9a9b8;--acc:#7d9bff;--blue:#3b5bff;--amber:#ff9f2e}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:24px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+html{background:var(--bg)}body{margin:0;color:var(--ink);font:16px/1.6 Inter,"Segoe UI",Arial,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.1;margin:0;text-wrap:balance;letter-spacing:-.015em}
 h2{font-size:clamp(27px,3.4vw,38px);margin-bottom:22px}h3{font-size:21px}
 p{margin:0;max-width:66ch}img{display:block;max-width:100%}a{color:inherit}ul{margin:0;padding-left:19px}
 a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .pan{background:var(--pan);border:1px solid var(--line);border-radius:12px;padding:clamp(20px,2.6vw,34px)}
 .soft{color:var(--soft)}
-@keyframes up{from{opacity:0;transform:translateY(22px)}}
+body::before,body::after{content:"";position:fixed;z-index:-1;pointer-events:none;aspect-ratio:1;background-size:contain}
+body::before{width:80vmax;top:-34vmax;right:-30vmax;opacity:.3;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200' fill='none' stroke='%237d9bff' stroke-width='.6'%3E%3Cpolygon points='184.0,100.0 196.9,103.5 196.5,110.0 183.2,111.6 181.9,118.7 193.7,125.0 191.8,131.2 178.5,129.9 175.7,136.4 185.8,145.2 182.6,150.9 169.9,146.6 165.7,152.4 173.6,163.2 169.2,168.0 157.8,161.0 152.4,165.7 157.7,178.0 152.3,181.7 142.8,172.3 136.4,175.7 138.9,188.8 132.9,191.3 125.6,180.0 118.7,181.9 118.2,195.3 111.7,196.3 107.2,183.7 100.0,184.0 96.5,196.9 90.0,196.5 88.4,183.2 81.3,181.9 75.0,193.7 68.8,191.8 70.1,178.5 63.6,175.7 54.8,185.8 49.1,182.6 53.4,169.9 47.6,165.7 36.8,173.6 32.0,169.2 39.0,157.8 34.3,152.4 22.0,157.7 18.3,152.3 27.7,142.8 24.3,136.4 11.2,138.9 8.7,132.9 20.0,125.6 18.1,118.7 4.7,118.2 3.7,111.7 16.3,107.2 16.0,100.0 3.1,96.5 3.5,90.0 16.8,88.4 18.1,81.3 6.3,75.0 8.2,68.8 21.5,70.1 24.3,63.6 14.2,54.8 17.4,49.1 30.1,53.4 34.3,47.6 26.4,36.8 30.8,32.0 42.2,39.0 47.6,34.3 42.3,22.0 47.7,18.3 57.2,27.7 63.6,24.3 61.1,11.2 67.1,8.7 74.4,20.0 81.3,18.1 81.8,4.7 88.3,3.7 92.8,16.3 100.0,16.0 103.5,3.1 110.0,3.5 111.6,16.8 118.7,18.1 125.0,6.3 131.2,8.2 129.9,21.5 136.4,24.3 145.2,14.2 150.9,17.4 146.6,30.1 152.4,34.3 163.2,26.4 168.0,30.8 161.0,42.2 165.7,47.6 178.0,42.3 181.7,47.7 172.3,57.2 175.7,63.6 188.8,61.1 191.3,67.1 180.0,74.4 181.9,81.3 195.3,81.8 196.3,88.3 183.7,92.8'/%3E%3Ccircle cx='100' cy='100' r='74'/%3E%3Ccircle cx='100' cy='100' r='66'/%3E%3Ccircle cx='100' cy='100' r='22'/%3E%3Ccircle cx='100' cy='100' r='9'/%3E%3Cpath d='M122.0 100.0L166.0 100.0'/%3E%3Cpath d='M111.0 119.1L133.0 157.2'/%3E%3Cpath d='M89.0 119.1L67.0 157.2'/%3E%3Cpath d='M78.0 100.0L34.0 100.0'/%3E%3Cpath d='M89.0 80.9L67.0 42.8'/%3E%3Cpath d='M111.0 80.9L133.0 42.8'/%3E%3C/svg%3E");animation:spin 90s linear infinite}
+body::after{width:62vmax;bottom:-30vmax;left:-24vmax;opacity:.26;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200' fill='none' stroke='%23ffb454' stroke-width='.6'%3E%3Cpolygon points='184.0,100.0 196.9,104.9 196.0,114.0 182.4,116.3 179.9,126.0 190.6,134.6 187.0,142.9 173.4,140.9 168.0,149.4 175.5,160.9 169.4,167.7 157.1,161.6 149.4,168.0 153.0,181.2 145.1,185.9 135.3,176.2 126.0,179.9 125.3,193.6 116.4,195.6 110.0,183.4 100.0,184.0 95.1,196.9 86.0,196.0 83.7,182.4 74.0,179.9 65.4,190.6 57.1,187.0 59.1,173.4 50.6,168.0 39.1,175.5 32.3,169.4 38.4,157.1 32.0,149.4 18.8,153.0 14.1,145.1 23.8,135.3 20.1,126.0 6.4,125.3 4.4,116.4 16.6,110.0 16.0,100.0 3.1,95.1 4.0,86.0 17.6,83.7 20.1,74.0 9.4,65.4 13.0,57.1 26.6,59.1 32.0,50.6 24.5,39.1 30.6,32.3 42.9,38.4 50.6,32.0 47.0,18.8 54.9,14.1 64.7,23.8 74.0,20.1 74.7,6.4 83.6,4.4 90.0,16.6 100.0,16.0 104.9,3.1 114.0,4.0 116.3,17.6 126.0,20.1 134.6,9.4 142.9,13.0 140.9,26.6 149.4,32.0 160.9,24.5 167.7,30.6 161.6,42.9 168.0,50.6 181.2,47.0 185.9,54.9 176.2,64.7 179.9,74.0 193.6,74.7 195.6,83.6 183.4,90.0'/%3E%3Ccircle cx='100' cy='100' r='74'/%3E%3Ccircle cx='100' cy='100' r='66'/%3E%3Ccircle cx='100' cy='100' r='22'/%3E%3Ccircle cx='100' cy='100' r='9'/%3E%3Cpath d='M122.0 100.0L166.0 100.0'/%3E%3Cpath d='M111.0 119.1L133.0 157.2'/%3E%3Cpath d='M89.0 119.1L67.0 157.2'/%3E%3Cpath d='M78.0 100.0L34.0 100.0'/%3E%3Cpath d='M89.0 80.9L67.0 42.8'/%3E%3Cpath d='M111.0 80.9L133.0 42.8'/%3E%3C/svg%3E");animation:spin 64s linear infinite reverse}
+@keyframes spin{to{rotate:1turn}}
+.ic{flex:none;width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.2em;margin-right:10px}
+.ic.tile{width:38px;height:38px;padding:8px;border-radius:10px;color:var(--acc);background:#3b5bff24;vertical-align:middle;margin-right:12px}
+.three .ic.tile{align-self:flex-start;margin:0 0 4px}.three .pan:nth-child(2) .ic.tile,.job:nth-child(2) .ic.tile,.two article:nth-child(2) .ic.tile{color:#ffb454;background:#ff9f2e22}
+.flow .ic.dot{position:absolute;left:0;top:0;width:32px;height:32px;padding:7px;border-radius:50%;margin:0;color:#ffb454;background:#ff9f2e26}
+aside a,.tabs button,footer div a{display:flex;align-items:center}aside a.cta{justify-content:center}
+.stage .pic{position:relative;touch-action:pan-y;cursor:grab;user-select:none}.stage img{-webkit-user-drag:none}
+.nav{position:absolute;top:50%;translate:0 -50%;width:40px;height:40px;display:grid;place-items:center;border:0;border-radius:50%;background:#0b0b10cc;color:#fff;cursor:pointer}.nav:hover{background:var(--blue)}.nav.prev{left:10px}.nav.next{right:10px}.nav .ic{margin:0;width:20px;height:20px}
+.count{position:absolute;right:10px;bottom:10px;padding:1px 10px;border-radius:99px;background:#0b0b10cc;color:#fff;font-size:13px}
+.tabs{position:relative;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}
+@keyframes up{from{opacity:0;transform:translateY(48px) scale(.94)}}
 .hero h1,.hero p,.hero img{animation:up .7s cubic-bezier(.2,.7,.2,1) backwards}.hero p{animation-delay:.12s}.hero img{animation-delay:.24s}
-.rv{opacity:0}.rv.in{opacity:1;animation:up .6s cubic-bezier(.2,.7,.2,1) backwards}
-.three .pan,.two article{transition:transform .25s,box-shadow .25s}.three .pan:hover,.two article:hover{transform:translateY(-4px);box-shadow:0 14px 30px #14141617}
+.rv{opacity:0}.rv.in{opacity:1;animation:up .7s cubic-bezier(.2,.7,.2,1) backwards}
+.three .pan,.two article{transition:transform .25s,box-shadow .25s}.three .pan:hover,.two article:hover{transform:translateY(-4px);box-shadow:0 16px 36px #3b5bff2e}
 .tabs button,aside a{transition:background-color .2s,color .2s}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
@@ -32,12 +45,12 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset
 aside{position:sticky;top:0;height:100vh;padding:28px 18px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:4px}
 aside b{font:600 19px "Space Grotesk",sans-serif;padding:0 14px}aside small{font-size:14px;color:var(--soft);padding:0 14px 20px}
 aside a{padding:11px 14px;border-radius:10px;text-decoration:none;color:var(--soft);font-weight:500}
-aside a:hover{background:var(--up);color:var(--ink)}aside a.on{background:var(--ink);color:#fff}
-aside .cta{margin-top:auto;background:var(--acc);color:#fff;font-weight:600;text-align:center}aside .cta:hover{background:var(--ink);color:#fff}
+aside a:hover{background:var(--up);color:var(--ink)}aside a.on{background:var(--up);color:#fff;box-shadow:inset 0 -2px var(--amber)}
+aside .cta{margin-top:auto;background:var(--blue);color:#fff;font-weight:600;text-align:center}aside .cta:hover{background:var(--amber);color:#fff}
 main{padding:24px clamp(16px,2.6vw,36px) 36px}
 section{padding-top:clamp(52px,6vw,84px)}
 @media(max-width:900px){.app{display:block}aside{height:auto;z-index:5;flex-direction:row;overflow-x:auto;padding:8px 12px;background:var(--bg);border:0;border-bottom:1px solid var(--line)}aside{scrollbar-width:none}aside::-webkit-scrollbar{display:none}aside a{flex:none;padding:9px 12px;font-size:15px}aside b,aside small,aside .cta{display:none}html{scroll-padding-top:72px}}
-.hero{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;background:var(--ink);color:#fff;border-radius:14px;overflow:hidden}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;background:linear-gradient(130deg,#1b2350,#15151c 52%,#38240f);border:1px solid var(--line);color:#fff;border-radius:14px;overflow:hidden}
 .hero div{padding:clamp(26px,4.4vw,60px)}.hero h1{font-size:clamp(34px,4.9vw,62px);font-weight:700;letter-spacing:-.03em}
 .hero p{font-size:18px;margin-top:20px;max-width:52ch;font-weight:500}
 .hero img{width:168px;height:168px;margin-right:clamp(26px,4.4vw,60px);border-radius:50%;border:5px solid #fff;object-fit:cover;object-position:50% 45%;background:#fff}
@@ -45,18 +58,18 @@ section{padding-top:clamp(52px,6vw,84px)}
 .orgs{margin-top:18px}.orgs h2{font-size:24px;margin:0}.orgs ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px 10px;margin-top:16px}.orgs li{background:var(--up);border-radius:8px;padding:6px 13px}
 </style>
 <div class="app">
-<aside><b>Muhammad Hafiz</b><small>Technical lead</small><a href="#home">Home</a><a href="#work">yCloudx</a><a href="#fixes">Problems solved</a><a href="#own">Own projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a><a class="cta" href="mailto:striferenergy@gmail.com">Email me</a></aside>
+<aside><b>Muhammad Hafiz</b><small>Technical lead</small><a href="#home"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8M5 10v10h14V10M10 20v-6h4v6"/></svg>Home</a><a href="#work"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>yCloudx</a><a href="#fixes"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6a4 4 0 0 0-5 5l-7 7 3 3 7-7a4 4 0 0 0 5-5l-3 3-3-3z"/></svg>Problems solved</a><a href="#own"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h6l2 2h10v11H3z"/></svg>Own projects</a><a href="#experience"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V4h6v3M3 13h18"/></svg>Experience</a><a href="#skills"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>Skills</a><a href="#contact"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Contact</a><a class="cta" href="mailto:striferenergy@gmail.com"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Email me</a></aside>
 <main>
 <div id="home">
   <header class="hero"><div><h1>I build the software that keeps buildings and machines running</h1><p>Technical lead and senior PHP developer in Shah Alam, Malaysia. For over nine years I have built yCloudx, a maintenance and building management platform, and led the team behind it.</p></div><img src="img/hafiz.jpg" alt="Portrait of Muhammad Hafiz" width="254" height="355"></header>
-  <div class="pan orgs"><h2>Organisations that use yCloudx</h2><ul id="orgs"></ul></div>
+  <div class="pan orgs"><h2><svg class="ic tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4h10v17M15 10h4v11M3 21h18M8 8h4M8 12h4M8 16h4"/></svg>Organisations that use yCloudx</h2><ul id="orgs"></ul></div>
 </div>
 
 <style>
 .view{display:grid;grid-template-columns:250px minmax(0,1fr);padding:0;overflow:hidden}
 .tabs{padding:14px;display:flex;flex-direction:column;gap:4px;border-right:1px solid var(--line)}
 .tabs button{font:500 16px Inter,sans-serif;text-align:left;color:var(--soft);background:none;border:0;border-radius:10px;padding:13px 14px;min-height:46px;cursor:pointer}
-.tabs button:hover{color:var(--ink);background:var(--up)}.tabs button[aria-selected=true]{background:var(--ink);color:#fff;font-weight:600}
+.tabs button:hover{color:var(--ink);background:var(--up)}.tabs button[aria-selected=true]{background:var(--blue);color:#fff;font-weight:600}
 .stage{padding:clamp(14px,2vw,26px)}.stage .pic{height:clamp(210px,38vw,500px);display:grid;place-items:center;background:var(--up);border-radius:12px;overflow:hidden}
 .stage img{width:100%;height:100%;object-fit:contain}.stage h3{margin:22px 0 6px;font-size:25px}.stage p{min-height:3.2em}
 #work>p{margin:-8px 0 26px}
@@ -67,14 +80,14 @@ section{padding-top:clamp(52px,6vw,84px)}
 </section>
 
 <style>
-.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.three .pan:nth-child(2) .big{color:#ffb454}.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .three .pan{display:flex;flex-direction:column;gap:10px}.big{font:700 clamp(26px,2.3vw,38px)/1.15 "Space Grotesk",sans-serif;color:var(--acc)}
 @media(max-width:1080px){.three{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="fixes"><h2>Problems I found and fixed</h2><div class="three">
-  <div class="pan"><span class="big">8 MB to 9.7 KB</span><h3>A check that ran on every page</h3><p class="soft">At worst it moved about 8 MB and ran 17,000 SQL statements per request. Now it sends 9.7 KB and runs a single update.</p></div>
-  <div class="pan"><span class="big">Every 5 seconds</span><h3>A sudden rise in cloud network cost</h3><p class="soft">A background worker was polling every client database that often. I fixed it with caching, conditional loading and batched email.</p></div>
-  <div class="pan"><span class="big">100+ files to one</span><h3>Notifications scattered across the code</h3><p class="soft">One template engine now handles in-app alerts, email, Telegram and push messages.</p></div>
+  <div class="pan"><svg class="ic tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18a9 9 0 1 1 16 0M12 14l4-4"/></svg><span class="big">8 MB to 9.7 KB</span><h3>A check that ran on every page</h3><p class="soft">At worst it moved about 8 MB and ran 17,000 SQL statements per request. Now it sends 9.7 KB and runs a single update.</p></div>
+  <div class="pan"><svg class="ic tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 19a5 5 0 1 1 .9-9.9A6 6 0 0 1 19.5 11 4 4 0 0 1 18 19z"/></svg><span class="big">Every 5 seconds</span><h3>A sudden rise in cloud network cost</h3><p class="soft">A background worker was polling every client database that often. I fixed it with caching, conditional loading and batched email.</p></div>
+  <div class="pan"><svg class="ic tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg><span class="big">100+ files to one</span><h3>Notifications scattered across the code</h3><p class="soft">One template engine now handles in-app alerts, email, Telegram and push messages.</p></div>
 </div></section>
 
 <style>
@@ -82,15 +95,15 @@ section{padding-top:clamp(52px,6vw,84px)}
 .two h3{font-size:28px;margin-bottom:10px}.two p+p{margin-top:12px}
 .phones{display:flex;gap:18px;height:400px;margin:28px 0 calc(-1*clamp(20px,2.6vw,34px));overflow:hidden;justify-content:center;margin-top:auto;padding-top:28px}
 .phones img{width:calc(50% - 9px);max-width:230px;height:auto;align-self:flex-start;border-radius:22px 22px 0 0}.phones img+img{margin-top:44px}
-.flow{list-style:none;padding:28px 0 0;margin:auto 0 0}.flow li{position:relative;padding:0 0 24px 38px}.flow li:last-child{padding-bottom:0}
-.flow li::before{content:"";position:absolute;left:4px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--acc)}.flow li:not(:last-child)::after{content:"";position:absolute;left:10px;top:22px;bottom:-4px;width:2px;background:var(--line)}
+.flow{list-style:none;padding:28px 0 0;margin:auto 0 0}.flow li{position:relative;padding:0 0 24px 46px}.flow li:last-child{padding-bottom:0}
+.flow li:not(:last-child)::after{content:"";position:absolute;left:15px;top:36px;bottom:4px;width:2px;background:var(--line)}
 .flow b{display:block;font-size:18px}
 @media(max-width:1000px){.two{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="own"><h2>Projects of my own</h2><div class="two">
-  <article class="pan"><h3>SnapOrder</h3><p>Snap order photos on a phone and download them on a PC, already named and sorted. It reads labels and barcodes, keeps quality check records, exports reports and still works offline.</p><p class="soft">Built alone with Node.js, Express and SQLite. The screens show sample orders.</p><div class="phones"><img src="img/snaporder-list.jpg" width="780" height="1688" alt="SnapOrder session list with sample orders"><img src="img/snaporder-session.jpg" width="780" height="1688" alt="SnapOrder session screen with camera and upload buttons"></div></article>
-  <article class="pan"><h3>AI Video Enhancer</h3><p>Makes videos look sharper before they are posted to WhatsApp or social media. The heavy work runs on one GPU computer, so the server stays small and cheap.</p><p class="soft">Node.js, FFmpeg, Real-ESRGAN and RIFE, with a WhatsApp bot and automatic deployment.</p>
-  <ol class="flow"><li><b>Upload</b><span class="soft">A video arrives from the web page or WhatsApp.</span></li><li><b>Queue</b><span class="soft">A small cloud server holds the job.</span></li><li><b>Enhance</b><span class="soft">The GPU computer adds frames, raises resolution and encodes.</span></li><li><b>Return</b><span class="soft">The finished video is ready to save and post.</span></li></ol></article>
+  <article class="pan"><h3><svg class="ic tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h4l2-3h4l2 3h4v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg>SnapOrder</h3><p>Snap order photos on a phone and download them on a PC, already named and sorted. It reads labels and barcodes, keeps quality check records, exports reports and still works offline.</p><p class="soft">Built alone with Node.js, Express and SQLite. The screens show sample orders.</p><div class="phones"><img src="img/snaporder-list.jpg" width="780" height="1688" alt="SnapOrder session list with sample orders"><img src="img/snaporder-session.jpg" width="780" height="1688" alt="SnapOrder session screen with camera and upload buttons"></div></article>
+  <article class="pan"><h3><svg class="ic tile" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3z"/></svg>AI Video Enhancer</h3><p>Makes videos look sharper before they are posted to WhatsApp or social media. The heavy work runs on one GPU computer, so the server stays small and cheap.</p><p class="soft">Node.js, FFmpeg, Real-ESRGAN and RIFE, with a WhatsApp bot and automatic deployment.</p>
+  <ol class="flow"><li><svg class="ic dot" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V5M7 10l5-5 5 5M5 20h14"/></svg><b>Upload</b><span class="soft">A video arrives from the web page or WhatsApp.</span></li><li><svg class="ic dot" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg><b>Queue</b><span class="soft">A small cloud server holds the job.</span></li><li><svg class="ic dot" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M10 10h4v4h-4zM9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3"/></svg><b>Enhance</b><span class="soft">The GPU computer adds frames, raises resolution and encodes.</span></li><li><svg class="ic dot" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><b>Return</b><span class="soft">The finished video is ready to save and post.</span></li></ol></article>
 </div></section>
 
 <style>
@@ -99,20 +112,20 @@ section{padding-top:clamp(52px,6vw,84px)}
 @media(max-width:680px){.job{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="experience"><h2>Experience</h2><div class="pan">
-  <div class="job"><span>Late 2017 to present</span><div><h3>Lestari Global Sdn Bhd</h3><p class="soft">Technical leader and senior developer</p><ul><li>Lead the development team: assign work, hold 1:1s and help with technical problems.</li><li>Set up the Git workflow and the checks before each production release.</li><li>Meet clients, gather requirements, propose solutions and run on-site training.</li><li>Integrate client systems, including CCTV, SAP and Microsoft sign-in.</li><li>Built Dev Chat, an internal tool that turns bug reports into tickets and opens them in AI coding tools.</li></ul></div></div>
-  <div class="job"><span>2016 to 2017</span><div><h3>Malaya Archery</h3><p class="soft">Programmer</p><ul><li>Built a web system that tracks the performance of archery students and coaches.</li><li>Built the company database and scoring systems.</li></ul></div></div>
-  <div class="job"><span>2014 to 2017</span><div><h3>German Malaysian Institute</h3><p class="soft">Diploma in Electronic and Information Technology</p></div></div></div>
+  <div class="job"><span>Late 2017 to present</span><div><h3><svg class="ic tile" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V4h6v3M3 13h18"/></svg>Lestari Global Sdn Bhd</h3><p class="soft">Technical leader and senior developer</p><ul><li>Lead the development team: assign work, hold 1:1s and help with technical problems.</li><li>Set up the Git workflow and the checks before each production release.</li><li>Meet clients, gather requirements, propose solutions and run on-site training.</li><li>Integrate client systems, including CCTV, SAP and Microsoft sign-in.</li><li>Built Dev Chat, an internal tool that turns bug reports into tickets and opens them in AI coding tools.</li></ul></div></div>
+  <div class="job"><span>2016 to 2017</span><div><h3><svg class="ic tile" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>Malaya Archery</h3><p class="soft">Programmer</p><ul><li>Built a web system that tracks the performance of archery students and coaches.</li><li>Built the company database and scoring systems.</li></ul></div></div>
+  <div class="job"><span>2014 to 2017</span><div><h3><svg class="ic tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5"/></svg>German Malaysian Institute</h3><p class="soft">Diploma in Electronic and Information Technology</p></div></div></div>
 </section>
 
 <style>
-.sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 40px;margin:0}.sk dt{font:600 19px "Space Grotesk",sans-serif;margin-bottom:5px}.sk dd{margin:0;color:var(--soft)}
+.sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 40px;margin:0}.sk dt{font:600 19px "Space Grotesk",sans-serif;margin-bottom:8px;display:flex;align-items:center;gap:12px}.sk svg{flex:none;width:38px;height:38px;padding:8px;border-radius:10px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;color:var(--acc);background:#3b5bff24}.sk>div:nth-child(even) svg{color:#ffb454;background:#ff9f2e22}.sk dd{margin:0;color:var(--soft)}
 @media(max-width:1000px){.sk{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.sk{grid-template-columns:minmax(0,1fr)}}
-footer{margin-top:clamp(52px,6vw,84px);background:var(--ink);color:#fff;border-radius:14px;padding:clamp(28px,5vw,64px)}footer h2{font-size:clamp(32px,4.6vw,54px);margin-bottom:12px}
+footer{margin-top:clamp(52px,6vw,84px);background:linear-gradient(130deg,#1b2350,#15151c 52%,#38240f);border:1px solid var(--line);color:#fff;border-radius:14px;padding:clamp(28px,5vw,64px)}footer h2{font-size:clamp(32px,4.6vw,54px);margin-bottom:12px}
 footer .mail{display:inline-block;margin:26px 0 20px;font:700 clamp(20px,3.4vw,34px) "Space Grotesk",sans-serif;overflow-wrap:anywhere}footer div{display:flex;flex-wrap:wrap;gap:6px 28px}footer div a{padding-block:9px;font-weight:600}footer a:focus-visible{outline-color:#fff}
 </style>
 <section id="skills"><h2>What I work with</h2><dl class="pan sk">
-  <div><dt>Languages</dt><dd>PHP, JavaScript, TypeScript, SQL, HTML, CSS, SCSS</dd></div><div><dt>Front end</dt><dd>jQuery, Bootstrap, DataTables, Leaflet, progressive web apps</dd></div><div><dt>Data</dt><dd>MySQL, multi-tenant design, query tuning, migrations, backups</dd></div><div><dt>Cloud and server</dt><dd>Node.js, AWS RDS and S3, PHP-FPM, Supervisor, cron jobs</dd></div><div><dt>Integrations</dt><dd>REST APIs, Firebase, Telegram, Mailgun, Google Maps and Calendar, Autodesk, SAP</dd></div><div><dt>AI-assisted development</dt><dd>Claude Code, Cursor, shared project rules, custom MCP server</dd></div></dl></section>
-<footer id="contact"><h2>Have a system to build or fix?</h2><p>Tell me what it needs to do and who will use it.</p><a class="mail" href="mailto:striferenergy@gmail.com">striferenergy@gmail.com</a><div><a href="https://github.com/hafieyz96">GitHub</a><a href="https://ycloudx.com/">yCloudx website</a></div></footer>
+  <div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>Languages</dt><dd>PHP, JavaScript, TypeScript, SQL, HTML, CSS, SCSS</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M3 8h18M8 21h8M12 17v4"/></svg>Front end</dt><dd>jQuery, Bootstrap, DataTables, Leaflet, progressive web apps</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>Data</dt><dd>MySQL, multi-tenant design, query tuning, migrations, backups</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 19a5 5 0 1 1 .9-9.9A6 6 0 0 1 19.5 11 4 4 0 0 1 18 19z"/></svg>Cloud and server</dt><dd>Node.js, AWS RDS and S3, PHP-FPM, Supervisor, cron jobs</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0zM12 17v4"/></svg>Integrations</dt><dd>REST APIs, Firebase, Telegram, Mailgun, Google Maps and Calendar, Autodesk, SAP</dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M10 10h4v4h-4zM9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3"/></svg>AI-assisted development</dt><dd>Claude Code, Cursor, shared project rules, custom MCP server</dd></div></dl></section>
+<footer id="contact"><h2>Have a system to build or fix?</h2><p>Tell me what it needs to do and who will use it.</p><a class="mail" href="mailto:striferenergy@gmail.com"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>striferenergy@gmail.com</a><div><a href="https://github.com/hafieyz96"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="7" r="2"/><path d="M6 7v10M18 9c0 5-12 3-12 8"/></svg>GitHub</a><a href="https://ycloudx.com/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>yCloudx website</a></div></footer>
 </main></div>
 <script>
 {
@@ -126,10 +139,19 @@ const mods=[
 ['3D building models','bim','yCloudx 3D building model view','BIM models shown beside asset records, using the Autodesk API.'],
 ['Utility billing','billing','yCloudx utility billing trend','Electricity and chilled water, from meter readings to tenant invoices, checked against real tariffs.'],
 ['OEE and production','oee','yCloudx OEE report','Availability, performance and quality for manufacturing, compared by product and machine.']];
-const pick=(k,focus)=>{const m=mods[k];$$('#tabs button').forEach((b,j)=>{b.setAttribute('aria-selected',j===k);b.tabIndex=j===k?0:-1;if(j===k&&focus)b.focus()});
-const i=$('#stage img');i.src=`img/${m[1]}.jpg`;i.alt=m[2];$('#stage .pic').classList.toggle('tall',k===2);if(!still)i.animate([{opacity:0,transform:'scale(.97)'},{opacity:1,transform:'none'}],{duration:350,easing:'ease-out'});$('#stage h3').textContent=m[0];$('#stage p').textContent=m[3]};
-$('#tabs').innerHTML=mods.map(m=>`<button type="button" role="tab" aria-controls="stage">${m[0]}</button>`).join('');
-$$('#tabs button').forEach((b,k)=>{b.onclick=()=>pick(k);b.onkeydown=e=>{const d={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();pick((k+d+mods.length)%mods.length,true)}}});
+let now=0;
+const pick=(k,focus,dir)=>{const m=mods[k];dir=dir||Math.sign(k-now)||1;now=k;$$('#tabs button').forEach((b,j)=>{b.setAttribute('aria-selected',j===k);b.tabIndex=j===k?0:-1;if(j===k&&focus)b.focus()});
+const i=$('#stage img');i.src=`img/${m[1]}.jpg`;i.alt=m[2];$('#stage .pic').classList.toggle('tall',k===2);if(!still)i.animate([{opacity:0,transform:`translateX(${dir*60}px)`},{opacity:1,transform:'none'}],{duration:320,easing:'ease-out'});$('.count').textContent=`${k+1} / ${mods.length}`;const t=$('#tabs'),a=$$('#tabs button')[k];t.scrollLeft=a.offsetLeft-(t.clientWidth-a.offsetWidth)/2;$('#stage h3').textContent=m[0];$('#stage p').textContent=m[3]};
+const tabIcons=['<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6a4 4 0 0 0-5 5l-7 7 3 3 7-7a4 4 0 0 0 5-5l-3 3-3-3z"/></svg>','<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>','<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>','<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9zM4 7.5l8 4.5 8-4.5M12 12v9"/></svg>','<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>','<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v16h16M8 16v-5M12 16V8M16 16v-7"/></svg>'];
+$('#tabs').innerHTML=mods.map((m,k)=>`<button type="button" role="tab" aria-controls="stage">${tabIcons[k]}${m[0]}</button>`).join('');
+$$('#tabs button').forEach((b,k)=>{b.onclick=()=>pick(k);b.onkeydown=e=>{const d={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();pick((k+d+mods.length)%mods.length,true,d)}}});
+const pic=$('#stage .pic'),step=d=>pick((now+d+mods.length)%mods.length,false,d);
+pic.insertAdjacentHTML('beforeend','<button type="button" class="nav prev" aria-label="Previous screen"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" class="nav next" aria-label="Next screen"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button><span class="count"></span>');
+$('.nav.prev').onclick=()=>step(-1);$('.nav.next').onclick=()=>step(1);
+let from=null;
+pic.onpointerdown=e=>{from=e.target.closest('button')?null:[e.clientX,e.clientY]};
+pic.onpointerup=e=>{if(!from)return;const x=e.clientX-from[0],y=e.clientY-from[1];from=null;if(Math.abs(x)>40&&Math.abs(x)>Math.abs(y))step(x<0?1:-1)};
+pic.onpointercancel=()=>{from=null};
 pick(0);
 const links=$$('aside a[href^="#"]');
 const spy=()=>{let on=links[0];for(const a of links)if($(a.hash).getBoundingClientRect().top<innerHeight*.4)on=a;links.forEach(a=>a.classList.toggle('on',a===on));
@@ -137,8 +159,9 @@ if(on!==last){last=on;const n=$('aside');n.scrollLeft=on.offsetLeft-(n.clientWid
 let last;
 addEventListener('scroll',spy,{passive:true});spy();
 if(!still&&'IntersectionObserver' in window){
-const io=new IntersectionObserver(es=>es.filter(e=>e.isIntersecting).forEach((e,n)=>{e.target.style.animationDelay=n*70+'ms';e.target.classList.add('in');io.unobserve(e.target)}),{rootMargin:'0px 0px -6% 0px'});
-$$('.orgs li,section>h2,#work>p,.view,.three .pan,.two article,.job,.sk>div,footer').forEach(el=>{el.classList.add('rv');io.observe(el)});
+const io=new IntersectionObserver(es=>es.filter(e=>e.isIntersecting).forEach((e,n)=>{e.target.style.animationDelay=n*70+'ms';e.target.classList.add('in')}),{rootMargin:'0px 0px -8% 0px'});
+const out=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)e.target.classList.remove('in')}),{rootMargin:'90px 0px'});
+$$('.orgs li,section>h2,#work>p,.view,.three .pan,.two article,.job,.sk>div,footer').forEach(el=>{el.classList.add('rv');io.observe(el);out.observe(el)});
 }
 }
 </script>
