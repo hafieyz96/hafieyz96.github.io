@@ -8,16 +8,21 @@
 <meta name="description" content="Muhammad Hafiz is a technical lead and senior PHP developer in Shah Alam, Malaysia. He builds yCloudx, a maintenance and building management platform.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
 <style>
-:root{color-scheme:dark;--bg:#081a19;--pan:#0e2726;--up:#143432;--line:#1f4643;--ink:#eaf6f4;--soft:#a3c0bc;--teal:#17b8a6;--sun:#f7c948}
+:root{color-scheme:light;--bg:#f5f5f3;--pan:#fff;--up:#ececea;--line:#dededa;--ink:#141416;--soft:#5a5a63;--acc:#2743d6}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:24px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,"Segoe UI",Arial,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.1;margin:0;text-wrap:balance;letter-spacing:-.015em}
 h2{font-size:clamp(27px,3.4vw,38px);margin-bottom:22px}h3{font-size:21px}
 p{margin:0;max-width:66ch}img{display:block;max-width:100%}a{color:inherit}ul{margin:0;padding-left:19px}
-a:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
-.pan{background:var(--pan);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,2.6vw,34px)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.pan{background:var(--pan);border:1px solid var(--line);border-radius:12px;padding:clamp(20px,2.6vw,34px)}
 .soft{color:var(--soft)}
+@keyframes up{from{opacity:0;transform:translateY(22px)}}
+.hero h1,.hero p,.hero img{animation:up .7s cubic-bezier(.2,.7,.2,1) backwards}.hero p{animation-delay:.12s}.hero img{animation-delay:.24s}
+.rv{opacity:0}.rv.in{opacity:1;animation:up .6s cubic-bezier(.2,.7,.2,1) backwards}
+.three .pan,.two article{transition:transform .25s,box-shadow .25s}.three .pan:hover,.two article:hover{transform:translateY(-4px);box-shadow:0 14px 30px #14141617}
+.tabs button,aside a{transition:background-color .2s,color .2s}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -27,12 +32,12 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset
 aside{position:sticky;top:0;height:100vh;padding:28px 18px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:4px}
 aside b{font:600 19px "Space Grotesk",sans-serif;padding:0 14px}aside small{font-size:14px;color:var(--soft);padding:0 14px 20px}
 aside a{padding:11px 14px;border-radius:10px;text-decoration:none;color:var(--soft);font-weight:500}
-aside a:hover{background:var(--pan);color:var(--ink)}aside a.on{background:var(--up);color:#fff}
-aside .cta{margin-top:auto;background:var(--teal);color:#04201d;font-weight:600;text-align:center}aside .cta:hover{background:#fff;color:#04201d}
+aside a:hover{background:var(--up);color:var(--ink)}aside a.on{background:var(--ink);color:#fff}
+aside .cta{margin-top:auto;background:var(--acc);color:#fff;font-weight:600;text-align:center}aside .cta:hover{background:var(--ink);color:#fff}
 main{padding:24px clamp(16px,2.6vw,36px) 36px}
 section{padding-top:clamp(52px,6vw,84px)}
 @media(max-width:900px){.app{display:block}aside{height:auto;z-index:5;flex-direction:row;overflow-x:auto;padding:8px 12px;background:var(--bg);border:0;border-bottom:1px solid var(--line)}aside{scrollbar-width:none}aside::-webkit-scrollbar{display:none}aside a{flex:none;padding:9px 12px;font-size:15px}aside b,aside small,aside .cta{display:none}html{scroll-padding-top:72px}}
-.hero{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;background:var(--teal);color:#04201d;border-radius:22px;overflow:hidden}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;background:var(--ink);color:#fff;border-radius:14px;overflow:hidden}
 .hero div{padding:clamp(26px,4.4vw,60px)}.hero h1{font-size:clamp(34px,4.9vw,62px);font-weight:700;letter-spacing:-.03em}
 .hero p{font-size:18px;margin-top:20px;max-width:52ch;font-weight:500}
 .hero img{width:168px;height:168px;margin-right:clamp(26px,4.4vw,60px);border-radius:50%;border:5px solid #fff;object-fit:cover;object-position:50% 45%;background:#fff}
@@ -51,8 +56,8 @@ section{padding-top:clamp(52px,6vw,84px)}
 .view{display:grid;grid-template-columns:250px minmax(0,1fr);padding:0;overflow:hidden}
 .tabs{padding:14px;display:flex;flex-direction:column;gap:4px;border-right:1px solid var(--line)}
 .tabs button{font:500 16px Inter,sans-serif;text-align:left;color:var(--soft);background:none;border:0;border-radius:10px;padding:13px 14px;min-height:46px;cursor:pointer}
-.tabs button:hover{color:#fff}.tabs button[aria-selected=true]{background:var(--teal);color:#04201d;font-weight:600}
-.stage{padding:clamp(14px,2vw,26px)}.stage .pic{height:clamp(210px,38vw,500px);display:grid;place-items:center;background:#061413;border-radius:12px;overflow:hidden}
+.tabs button:hover{color:var(--ink);background:var(--up)}.tabs button[aria-selected=true]{background:var(--ink);color:#fff;font-weight:600}
+.stage{padding:clamp(14px,2vw,26px)}.stage .pic{height:clamp(210px,38vw,500px);display:grid;place-items:center;background:var(--up);border-radius:12px;overflow:hidden}
 .stage img{width:100%;height:100%;object-fit:contain}.stage h3{margin:22px 0 6px;font-size:25px}.stage p{min-height:3.2em}
 #work>p{margin:-8px 0 26px}
 @media(max-width:760px){.view{grid-template-columns:minmax(0,1fr)}.tabs{flex-direction:row;overflow-x:auto;border-right:0;border-bottom:1px solid var(--line)}.tabs button{flex:none}.stage .pic.tall{height:440px}}
@@ -63,7 +68,7 @@ section{padding-top:clamp(52px,6vw,84px)}
 
 <style>
 .three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-.three .pan{display:flex;flex-direction:column;gap:10px}.big{font:700 clamp(30px,3.3vw,44px)/1.05 "Space Grotesk",sans-serif;color:var(--sun)}
+.three .pan{display:flex;flex-direction:column;gap:10px}.big{font:700 clamp(26px,2.3vw,38px)/1.15 "Space Grotesk",sans-serif;color:var(--acc)}
 @media(max-width:1080px){.three{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="fixes"><h2>Problems I found and fixed</h2><div class="three">
@@ -78,7 +83,7 @@ section{padding-top:clamp(52px,6vw,84px)}
 .phones{display:flex;gap:18px;height:400px;margin:28px 0 calc(-1*clamp(20px,2.6vw,34px));overflow:hidden;justify-content:center;margin-top:auto;padding-top:28px}
 .phones img{width:calc(50% - 9px);max-width:230px;height:auto;align-self:flex-start;border-radius:22px 22px 0 0}.phones img+img{margin-top:44px}
 .flow{list-style:none;padding:28px 0 0;margin:auto 0 0}.flow li{position:relative;padding:0 0 24px 38px}.flow li:last-child{padding-bottom:0}
-.flow li::before{content:"";position:absolute;left:4px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--sun)}.flow li:not(:last-child)::after{content:"";position:absolute;left:10px;top:22px;bottom:-4px;width:2px;background:var(--line)}
+.flow li::before{content:"";position:absolute;left:4px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--acc)}.flow li:not(:last-child)::after{content:"";position:absolute;left:10px;top:22px;bottom:-4px;width:2px;background:var(--line)}
 .flow b{display:block;font-size:18px}
 @media(max-width:1000px){.two{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -90,7 +95,7 @@ section{padding-top:clamp(52px,6vw,84px)}
 
 <style>
 .job{display:grid;grid-template-columns:170px minmax(0,1fr);gap:6px 28px;padding-block:24px;border-top:1px solid var(--line)}.job:first-child{border:0;padding-top:0}.job:last-child{padding-bottom:0}
-.job p{margin-bottom:10px}.job li{margin-bottom:5px}.job>span{color:var(--teal);font-weight:600}
+.job p{margin-bottom:10px}.job li{margin-bottom:5px}.job>span{color:var(--acc);font-weight:600}
 @media(max-width:680px){.job{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="experience"><h2>Experience</h2><div class="pan">
@@ -102,8 +107,8 @@ section{padding-top:clamp(52px,6vw,84px)}
 <style>
 .sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 40px;margin:0}.sk dt{font:600 19px "Space Grotesk",sans-serif;margin-bottom:5px}.sk dd{margin:0;color:var(--soft)}
 @media(max-width:1000px){.sk{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.sk{grid-template-columns:minmax(0,1fr)}}
-footer{margin-top:clamp(52px,6vw,84px);background:var(--sun);color:#1c2a10;border-radius:22px;padding:clamp(28px,5vw,64px)}footer h2{font-size:clamp(32px,4.6vw,54px);margin-bottom:12px}
-footer .mail{display:inline-block;margin:26px 0 20px;font:700 clamp(20px,3.4vw,34px) "Space Grotesk",sans-serif;overflow-wrap:anywhere}footer div{display:flex;flex-wrap:wrap;gap:6px 28px}footer div a{padding-block:9px;font-weight:600}
+footer{margin-top:clamp(52px,6vw,84px);background:var(--ink);color:#fff;border-radius:14px;padding:clamp(28px,5vw,64px)}footer h2{font-size:clamp(32px,4.6vw,54px);margin-bottom:12px}
+footer .mail{display:inline-block;margin:26px 0 20px;font:700 clamp(20px,3.4vw,34px) "Space Grotesk",sans-serif;overflow-wrap:anywhere}footer div{display:flex;flex-wrap:wrap;gap:6px 28px}footer div a{padding-block:9px;font-weight:600}footer a:focus-visible{outline-color:#fff}
 </style>
 <section id="skills"><h2>What I work with</h2><dl class="pan sk">
   <div><dt>Languages</dt><dd>PHP, JavaScript, TypeScript, SQL, HTML, CSS, SCSS</dd></div><div><dt>Front end</dt><dd>jQuery, Bootstrap, DataTables, Leaflet, progressive web apps</dd></div><div><dt>Data</dt><dd>MySQL, multi-tenant design, query tuning, migrations, backups</dd></div><div><dt>Cloud and server</dt><dd>Node.js, AWS RDS and S3, PHP-FPM, Supervisor, cron jobs</dd></div><div><dt>Integrations</dt><dd>REST APIs, Firebase, Telegram, Mailgun, Google Maps and Calendar, Autodesk, SAP</dd></div><div><dt>AI-assisted development</dt><dd>Claude Code, Cursor, shared project rules, custom MCP server</dd></div></dl></section>
@@ -113,6 +118,7 @@ footer .mail{display:inline-block;margin:26px 0 20px;font:700 clamp(20px,3.4vw,3
 {
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 $('#orgs').innerHTML='KLCC,Gas District Cooling,TM,SIRIM,JKR,Cyberview,ZUS Coffee,Adabi,Jabatan Perdana Menteri,MITI,Putrajaya Holdings,Sime Darby Plantation,FELDA,PPB Group,Urusharta Jamaah,and more'.split(',').map(o=>`<li>${o}</li>`).join('');
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const mods=[
 ['Work orders','work-orders','yCloudx corrective maintenance overview with a breakdown heatmap','Breakdowns and planned maintenance, from request to verified repair, with checklists, SLA tracking, signatures and PDF reports.'],
 ['Assets','asset-map','yCloudx asset map grouped by location','Every machine by site and location, with QR codes, history, downtime, spare parts and stock.'],
@@ -121,7 +127,7 @@ const mods=[
 ['Utility billing','billing','yCloudx utility billing trend','Electricity and chilled water, from meter readings to tenant invoices, checked against real tariffs.'],
 ['OEE and production','oee','yCloudx OEE report','Availability, performance and quality for manufacturing, compared by product and machine.']];
 const pick=(k,focus)=>{const m=mods[k];$$('#tabs button').forEach((b,j)=>{b.setAttribute('aria-selected',j===k);b.tabIndex=j===k?0:-1;if(j===k&&focus)b.focus()});
-const i=$('#stage img');i.src=`img/${m[1]}.jpg`;i.alt=m[2];$('#stage .pic').classList.toggle('tall',k===2);$('#stage h3').textContent=m[0];$('#stage p').textContent=m[3]};
+const i=$('#stage img');i.src=`img/${m[1]}.jpg`;i.alt=m[2];$('#stage .pic').classList.toggle('tall',k===2);if(!still)i.animate([{opacity:0,transform:'scale(.97)'},{opacity:1,transform:'none'}],{duration:350,easing:'ease-out'});$('#stage h3').textContent=m[0];$('#stage p').textContent=m[3]};
 $('#tabs').innerHTML=mods.map(m=>`<button type="button" role="tab" aria-controls="stage">${m[0]}</button>`).join('');
 $$('#tabs button').forEach((b,k)=>{b.onclick=()=>pick(k);b.onkeydown=e=>{const d={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();pick((k+d+mods.length)%mods.length,true)}}});
 pick(0);
@@ -130,6 +136,10 @@ const spy=()=>{let on=links[0];for(const a of links)if($(a.hash).getBoundingClie
 if(on!==last){last=on;const n=$('aside');n.scrollLeft=on.offsetLeft-(n.clientWidth-on.offsetWidth)/2}};
 let last;
 addEventListener('scroll',spy,{passive:true});spy();
+if(!still&&'IntersectionObserver' in window){
+const io=new IntersectionObserver(es=>es.filter(e=>e.isIntersecting).forEach((e,n)=>{e.target.style.animationDelay=n*70+'ms';e.target.classList.add('in');io.unobserve(e.target)}),{rootMargin:'0px 0px -6% 0px'});
+$$('.orgs li,section>h2,#work>p,.view,.three .pan,.two article,.job,.sk>div,footer').forEach(el=>{el.classList.add('rv');io.observe(el)});
+}
 }
 </script>
 </body>
